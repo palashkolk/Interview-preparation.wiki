@@ -6,20 +6,8 @@ Advanced technologies such as accelerators, lasers, supercomputers, advanced mat
 * Why is DAE involved in radiation technologies?
 Radiation technology has many application. Following are the few examples,
 +developing better crop varieties (including climate tolerant crops),
-+crop protection,
-+post-harvest technologies, `
-> > > > `radio-diagnosis, `
-> > > > `radiotherapy of diseases like cancer, `
-> > > > `technologies for safe drinking water, `
-> > > > `urban waste management, `
-> > > > `sea water desalination, `
-> > > > `nuclear waste management.`
-Why is DAE involved in basic research?
++crop protection
++post-harvest technologies
+
+* Why is DAE involved in basic research?
 It contributes to the enrichment of knowledge by way of support to basic research (in nuclear physics and related frontier areas of science; interaction with universities, academic institutions & other scientific dept of GOI; R&D projects heaving a bearing in DAE’s programme, and international collaboration)
-
-
-***
-
-***
-
-***
