@@ -1,7 +1,8 @@
-Vision of DAE
+# DAE overall view
+## Vision of DAE
 Empowering India (through nuclear technology, creation of more wealth and providing better quality of life to its citizen)
-Business of DAE ?
 
+Business of DAE ?
 DAE is engaged in the design, construction and operation of (nuclear reactors & power reactors and the supporting nuclear fuel cycle infrastructure) to achieve these objectives.
 It is also engaged in advanced techs, radiation tech, and basic research.
 
