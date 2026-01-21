@@ -6,7 +6,7 @@ Advanced technologies such as accelerators, lasers, supercomputers, advanced mat
 
 > Why is DAE involved in radiation technologies?
 
-[[Radiation technology|]] has many application. Following are the few examples,
+[[Radiation technology|https://github.com/palashkolk/Interview-preparation/wiki/Radiation-technology]] has many application. Following are the few examples,
 
 1. developing better crop varieties (including climate tolerant crops),
 1. crop protection
