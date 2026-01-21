@@ -1,5 +1,4 @@
 # DAE overall view
-## Vision of DAE
 Empowering India (through nuclear technology, creation of more wealth and providing better quality of life to its citizen)
 
 Business of DAE ?
