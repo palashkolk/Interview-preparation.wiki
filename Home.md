@@ -2,7 +2,7 @@
 
 Aim of DAE is to empower India (through nuclear technology, creation of more wealth and providing better quality of life to its citizen). And to achieve that aim, DAE is engaged in the design, construction and operation of nuclear reactors & power reactors plus the supporting nuclear fuel cycle infrastructure. 
 
-It is also engaged in different fields such as [[advanced technologies|]], [[radiation technologies|https://github.com/palashkolk/Interview-preparation/wiki/Radiation-technology]], and [[basic research|]].
+It is also engaged in different fields such as [[advanced technologies|/Advanced-technologies]], [[radiation technologies|https://github.com/palashkolk/Interview-preparation/wiki/Radiation-technology]], and [[basic research|]].
 
 > Why is DAE interested in advanced technology?
 
