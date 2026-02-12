@@ -6,7 +6,7 @@ India's three-stage nuclear power programme was planned by physicist [Homi Bhabh
 
 NPCIL (Nuclear Power Corporation of India limited) is the main authority which is responsible for nuclear power reactor design, permission etc. It currently runs 23 power reactors, 7480 Mw installed capacity. 9 recators (PHWR, LWR) are currently under construction and permission for another 10 PHWRs  has been received. New sites have also been identified for more reactors.
 
-![nuclear power plant](https://github.com/palashkolk/Interview-preparation/blob/main/nuclear_power_plant.jpg)
+![nuclear power plant](https://github.com/palashkolk/Interview-preparation/blob/main/Nuclear-Power-Plants-in-India-710C-gkinsights.png)
 
 
 
