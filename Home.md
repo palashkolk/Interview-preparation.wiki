@@ -1,4 +1,4 @@
-# DAE in a nutshell
+# The big picture
 
 Aim of DAE is to empower India (through nuclear technology, creation of more wealth and providing better quality of life to its citizen). And to achieve that aim, DAE is engaged in the design, construction and operation of nuclear reactors & power reactors plus the supporting nuclear fuel cycle infrastructure through various stages of [[nuclear power programme]].
 
