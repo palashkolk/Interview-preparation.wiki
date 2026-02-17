@@ -22,15 +22,3 @@ For faster nuclear power capacity addition, in parallel to the indigenous three-
 
 
 There are 63 organizations under DAE.  The [[Department of Atomic Energy (DAE)|]] in India has a complex structure with a central secretariat overseeing various research centers (like BARC, IGCAR), industrial units (NFC, HWB), public sector undertakings (NPCIL, ECIL, UCIL), and aided institutions (TIFR, TMC, SINP), all functioning under the Atomic Energy Commission (AEC) chaired by the Prime Minister, with operational leadership from the Secretary DAE, handling nuclear power, research, and strategic energy initiatives. 
-Here's a breakdown of DAE's main components:
-1. Research & Development Sector
-   1. Bhabha Atomic Research Centre (BARC), Mumbai.
-   1. Indira Gandhi Centre for Atomic Research (IGCAR), Kalpakkam.
-   1. Raja Ramanna Centre for Advanced Technology (RRCAT), Indore.
-   1. Variable Energy Cyclotron Centre (VECC), Kolkata.
-   1. Atomic Minerals Directorate for Exploration and Research (AMD), Hyderabad.
-   1. Global Centre for Nuclear Energy Partnership (GCNEP), Bahadurgarh. 
-2. Industries & Mineral Sector
-   1. Nuclear Fuel Complex (NFC), Hyderabad.
-   1. Heavy Water Board (HWB), Mumbai.
-   1. Board of Radiation and Isotope Technology (BRIT), Mumbai. 
