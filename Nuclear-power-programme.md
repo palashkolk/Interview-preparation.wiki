@@ -1,3 +1,6 @@
+India's three-stage nuclear power programme was planned by physicist [Homi Bhabha](https://en.wikipedia.org/wiki/Homi_Jehangir_Bhabha) in the 1950s to secure the country's long term energy independence, through the use of uranium and thorium reserves found in the monazite sands of coastal regions of South India. Thorium is particularly attractive for India, as India has only around 1–2% of the global uranium reserves, but one of the largest shares of global thorium reserves at about 25% of the world's known thorium reserves. However, thorium is more difficult to use than uranium as a fuel because it requires breeding, and global uranium prices remain low enough that breeding is not cost effective. The Indian nuclear establishment estimates that the country could produce 500 GWe for at least four centuries using just the country's economically extractable thorium reserves. The first Prototype Fast Breeder Reactor has been repeatedly delayed and India continues to import thousands of Tonnes of uranium from Russia, Kazakhstan, France, and Uzbekistan.
+
+
 * Nuclear power programme: Stage1
     * Pressurized heavy water reactors (PHWRs)
         * Intro
