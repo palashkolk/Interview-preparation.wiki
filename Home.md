@@ -6,15 +6,8 @@ Atomic energy activities in the country are governed by the Atomic Energy Act. T
 
 NPCIL (Nuclear Power Corporation of India limited) is the main authority which is responsible for nuclear power reactor design, permission etc. It currently runs 23 power reactors (7480 Mw installed capacity). 9 recators (PHWR, LWR) are currently under construction and permission for another 10 PHWRs has been received. New sites have also been identified for more reactors.
 
+<img width="300" height="412" alt="Nuclear-Power-Plants-in-India-Map" src="https://github.com/user-attachments/assets/ce7bc5ef-78eb-471a-99b2-3892f7a7c2ec" align="right" >
 
-<figure>
-  <img width="300" height="412" alt="Nuclear-Power-Plants-in-India-Map" src="https://github.com/user-attachments/assets/ce7bc5ef-78eb-471a-99b2-3892f7a7c2ec" align="right" >
-  <figcaption style ="text-align: center; font-size: 0.9em; color: gray;">
-    Picture of nuclear power station across India.
-  </figcaption>
-</figure>
-
-![This will be the caption text](/images/nuclear_power_plant.jpg)
 
 To complete all the stages, it will take time. Hence, innovative design of reactors for direct use of thorium is also in progress in parallel to three stage program. In this context, the frontier technologies being developed include the Accelerator Driven Systems (ADS) and Advanced Heavy Water Reactor (AHWR).
 
