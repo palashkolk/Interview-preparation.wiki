@@ -14,6 +14,7 @@ NPCIL (Nuclear Power Corporation of India limited) is the main authority which i
 </figure>
 
 ![This will be the caption text](./images/nuclear_power_plant.jpg)
+[[images/nuclear_power_plant.jpg|Alt text for the image]]
 
 
 The 2005 Indo–US Nuclear Deal and the NSG waiver, which ended more than three decades of international isolation of the Indian civil nuclear programme, have created new interests.
