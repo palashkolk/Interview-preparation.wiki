@@ -1,6 +1,6 @@
 # Short introduction to DAE and its function
 
-**Aim of DAE is to empower India** (through nuclear technology, creation of more wealth and providing better quality of life to its citizen). To achieve this aim, DAE is engaged in the design, construction and operation of nuclear reactors & power reactors plus the supporting nuclear fuel cycle infrastructure through various stages of [[**nuclear power programme**]]. It is also engaged in different fields such as [[**advanced technologies**|]], [[**radiation technologies**|]], and [[**basic research**|]].
+**Aim of DAE is to empower India** (through nuclear technology, creation of more wealth and providing better quality of life to its citizen). To achieve this aim, DAE is engaged in the design, construction and operation of nuclear reactors & power reactors plus the supporting nuclear fuel cycle infrastructure through various stages of **[[nuclear power programme]]**. It is also engaged in different fields such as **[[advanced technologies|]]**, **[[radiation technologies|]]**, and **[[basic research]]**.
 
 Atomic energy activities in the country are governed by the Atomic Energy Act. The commercial nuclear power program of the first stage (comprising of PHWRs and imported LWRs) is being implemented by Nuclear Power Corporation of India Limited (NPCIL), and the second stage ( comprising of Fast Breeder Reactors) by Bharatiya Nabhikiya Vidyut Nigam Limited (BHAVINI), both companies owned fully by the union government in accordance with the provisions of the act.
 
