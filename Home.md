@@ -14,14 +14,14 @@ NPCIL (Nuclear Power Corporation of India limited) is the main authority which i
 </figure>
 
 
-The 2005 [Indo–US Nuclear Deal](https://en.wikipedia.org/wiki/U.S.-India_Civil_Nuclear_Agreement) and the [NSG](https://en.wikipedia.org/wiki/Nuclear_Suppliers_Group) waiver, which ended more than three decades of international isolation of the Indian civil nuclear programme, have created new interests.
+The 2005 Indo–US Nuclear Deal and the NSG waiver, which ended more than three decades of international isolation of the Indian civil nuclear programme, have created new interests.
 
 Considering the sequential nature of the indigenous nuclear power program, and the lead time involved at each stage, it is expected that appreciable time will be taken for direct thorium utilization. Therefore, innovative design of reactors for direct use of thorium is also in progress in parallel to three stage program. In this context, the frontier technologies being developed include the Accelerator Driven Systems (ADS) and Advanced Heavy Water Reactor (AHWR).
 
 For faster nuclear power capacity addition, in parallel to the indigenous three-stage program, additionalities based on imports have been introduced. Two Light Water Reactors (LWRs) of 1000 MWe each are under construction at Kudankulam in technical cooperation with the Russian Federation. As capacity addition through the indigenous route is guided by the fuel cycle linkages of the sequential three-stage program, faster capacity addition in the near term to meet the electricity needs of the country will be possible through these additionalities.
 
 
-There are 63 organizations under DAE.  The Department of Atomic Energy (DAE) in India has a complex structure with a central secretariat overseeing various research centers (like BARC, IGCAR), industrial units (NFC, HWB), public sector undertakings (NPCIL, ECIL, UCIL), and aided institutions (TIFR, TMC, SINP), all functioning under the Atomic Energy Commission (AEC) chaired by the Prime Minister, with operational leadership from the Secretary DAE, handling nuclear power, research, and strategic energy initiatives. 
+There are 63 organizations under DAE.  The [[Department of Atomic Energy (DAE)|]] in India has a complex structure with a central secretariat overseeing various research centers (like BARC, IGCAR), industrial units (NFC, HWB), public sector undertakings (NPCIL, ECIL, UCIL), and aided institutions (TIFR, TMC, SINP), all functioning under the Atomic Energy Commission (AEC) chaired by the Prime Minister, with operational leadership from the Secretary DAE, handling nuclear power, research, and strategic energy initiatives. 
 Here's a breakdown of DAE's main components:
 1. Research & Development Sector
    1. Bhabha Atomic Research Centre (BARC), Mumbai.
