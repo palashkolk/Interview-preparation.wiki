@@ -14,7 +14,7 @@ NPCIL (Nuclear Power Corporation of India limited) is the main authority which i
   </figcaption>
 </figure>
 
-![This will be the caption text](./images/nuclear_power_plant.jpg)
+![This will be the caption text](/images/nuclear_power_plant.jpg)
 
 To complete all the stages, it will take time. Hence, innovative design of reactors for direct use of thorium is also in progress in parallel to three stage program. In this context, the frontier technologies being developed include the Accelerator Driven Systems (ADS) and Advanced Heavy Water Reactor (AHWR).
 
