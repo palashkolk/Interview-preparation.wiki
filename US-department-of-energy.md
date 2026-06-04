@@ -7,6 +7,11 @@ Following laboratories focus on fundamental research, physics, computing, and en
 * Brookhaven National Laboratory - Nuclear and particle physics, materials science, and energy
 * Lawrence Berkeley National Laboratory – Biosciences, physical sciences, and computing
 * Oak Ridge National Laboratory – Nuclear science, neutron scattering, and high-performance computing
+    * Spallation neutron source
+    * High flux isotope reactor
+    * Exascale computing
+    * Genesis mission - Quantum computing + AI
+    * Fission & fusion R&D - Plasma tech for fusion
 * Pacific Northwest National Laboratory – Environmental sciences, energy, and national security
 * Princeton Plasma Physics Laboratory – Plasma physics and fusion energy research
 * SLAC National Accelerator Laboratory – Particle physics and photon science using advanced linear accelerators
