@@ -1,32 +1,13 @@
-[Ames National Laboratory](https://en.wikipedia.org/wiki/Ames_National_Laboratory)
-[Argonne National Laboratory](https://en.wikipedia.org/wiki/Argonne_National_Laboratory)
-[Brookhaven National Laboratory](https://en.wikipedia.org/wiki/Brookhaven_National_Laboratory)
-[Fermi National Accelerator Laboratory](https://en.wikipedia.org/wiki/Fermi_National_Accelerator_Laboratory)
-[Idaho National Laboratory](https://en.wikipedia.org/wiki/Idaho_National_Laboratory)
-[Lawrence Berkeley National Laboratory](https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory)
-[Lawrence Livermore National Laboratory](https://en.wikipedia.org/wiki/Lawrence_Livermore_National_Laboratory)
-[Los Alamos National Laboratory](https://en.wikipedia.org/wiki/Los_Alamos_National_Laboratory)
-[National Energy Technology Laboratory](https://en.wikipedia.org/wiki/National_Energy_Technology_Laboratory)
-[National Renewable Energy Laboratory](https://en.wikipedia.org/wiki/National_Renewable_Energy_Laboratory)
-[Oak Ridge National Laboratory](https://en.wikipedia.org/wiki/Oak_Ridge_National_Laboratory)
-[Pacific Northwest National Laboratory](https://en.wikipedia.org/wiki/Pacific_Northwest_National_Laboratory)
-[Princeton Plasma Physics Laboratory](https://en.wikipedia.org/wiki/Princeton_Plasma_Physics_Laboratory)
-[Sandia National Laboratories](https://en.wikipedia.org/wiki/Sandia_National_Laboratories) (SNL)
-[Savannah River National Laboratory](https://en.wikipedia.org/wiki/Savannah_River_National_Laboratory)
-DOE/SNL [Scaled Wind Farm Technology (SWiFT) Facility](https://en.wikipedia.org/wiki/Scaled_Wind_Farm_Technology_(SWiFT)_Facility)
-[SLAC National Accelerator Laboratory](https://en.wikipedia.org/wiki/SLAC_National_Accelerator_Laboratory)
-[Thomas Jefferson National Accelerator Facility](https://en.wikipedia.org/wiki/Thomas_Jefferson_National_Accelerator_Facility)
-[Albany Research Center](https://en.wikipedia.org/wiki/Albany_Research_Center)
-[Bettis Atomic Power Laboratory](https://en.wikipedia.org/wiki/Bettis_Atomic_Power_Laboratory) – under [NNSA](https://en.wikipedia.org/wiki/National_Nuclear_Security_Administration) designs/develops nuclear-powered propulsion for the U.S. Navy
-[Kansas City National Security Campus](https://en.wikipedia.org/wiki/Kansas_City_Plant)
-[Knolls Atomic Power Laboratory](https://en.wikipedia.org/wiki/Knolls_Atomic_Power_Laboratory) – under [NNSA](https://en.wikipedia.org/wiki/National_Nuclear_Security_Administration) designs/develops nuclear-powered propulsion for the U.S. Navy
-[National Petroleum Technology Office](https://en.wikipedia.org/wiki/National_Petroleum_Technology_Office)
-[Nevada National Security Site](https://en.wikipedia.org/wiki/Nevada_Test_Site)
-[New Brunswick Laboratory](https://en.wikipedia.org/wiki/New_Brunswick_Laboratory)
-[Office of Fossil Energy](https://en.wikipedia.org/w/index.php?title=Office_of_Fossil_Energy&action=edit&redlink=1)[[40]](https://en.wikipedia.org/wiki/United_States_Department_of_Energy#cite_note-40)
-[Office of River Protection](https://en.wikipedia.org/w/index.php?title=Office_of_River_Protection&action=edit&redlink=1)[[41]](https://en.wikipedia.org/wiki/United_States_Department_of_Energy#cite_note-41)
-[Pantex Plant](https://en.wikipedia.org/wiki/Pantex)
-[Radiological and Environmental Sciences Laboratory](https://en.wikipedia.org/wiki/Radiological_and_Environmental_Sciences_Laboratory)
-[Savannah River Site](https://en.wikipedia.org/wiki/Savannah_River_Site)—separate from [Savannah River National Laboratory](https://en.wikipedia.org/wiki/Savannah_River_National_Laboratory)
-[Y-12 National Security Complex](https://en.wikipedia.org/wiki/Y-12_National_Security_Complex)
-[Yucca Mountain nuclear waste repository](https://en.wikipedia.org/wiki/Yucca_Mountain_nuclear_waste_repository)
+**Science & Energy Laboratories**
+
+Following laboratories focus on fundamental research, physics, computing, and environmental science.
+
+* Ames National Laboratory – Materials science, chemical sciences, and critical minerals.
+* Argonne National Laboratory – Advanced computing, battery research, and nuclear physics.
+* Brookhaven National Laboratory - Nuclear and particle physics, materials science, and energy
+* Lawrence Berkeley National Laboratory – Biosciences, physical sciences, and computing
+* Oak Ridge National Laboratory – Nuclear science, neutron scattering, and high-performance computing
+* Pacific Northwest National Laboratory – Environmental sciences, energy, and national security
+* Princeton Plasma Physics Laboratory – Plasma physics and fusion energy research
+* SLAC National Accelerator Laboratory – Particle physics and photon science using advanced linear accelerators
+* Thomas Jefferson National Accelerator Facility – Nuclear physics and superconducting accelerator technology.
