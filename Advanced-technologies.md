@@ -15,10 +15,11 @@ The AHWR is another innovative concept, which will act as a bridge between the f
 
 **Spallation Neutron source**
 
-Instead of using a steady-state nuclear reactor, SNS uses a massive particle accelerator to literally "smash" neutrons out of heavy atomic nuclei, acting like a high-speed strobe light that lets scientists see the atomic structure of materials without destroying them. The primary advantage of SNS over traditional nuclear reactor (like high flux isotope reactor) is that SNS produces pulsed neutrons via an accelerator, whereas a reactor produces a continuous stream of neutrons via nuclear fission.
+Instead of using a steady-state nuclear reactor, SNS uses a massive particle accelerator to literally "smash" neutrons out of heavy atomic nuclei, acting like a high-speed strobe light that lets scientists see the atomic structure of materials without destroying them. The primary advantage of SNS over traditional nuclear reactor (like high flux isotope reactor) is that SNS produces pulsed neutrons via an accelerator, whereas a reactor produces a continuous stream of neutrons via nuclear fission. 
 
 **How the Spallation Process Works**
-The entire process of creating a single burst of neutrons happens in just a fraction of a second through five key phases:
+
+In a Spallation Neutron Source (SNS), spallation works by bombarding a heavy metal target with a high-energy proton beam traveling near the speed of light. The high-energy proton hits a heavy target nucleus dead-on. Because its kinetic energy is so massive, its de Broglie wavelength is shorter than the distance between individual nucleons inside the atom. It does not see the nucleus as a single object; instead, it plows directly into individual protons and neutrons like a cue ball breaking a rack of billiard balls.  The sheer kinetic energy of the protons shatters the target nuclei, causing them to "spall" (chip off) and release a highly intense burst of free neutrons. The entire process of creating a single burst of neutrons happens in just a fraction of a second through five key phases:
 * **Ion Production**: An ion source creates negatively charged hydrogen ions (each containing one proton and two electrons).
 * **The Linear Accelerator (Linac)**: These ions are injected into a long accelerator. Using ultra-cold, superconducting niobium cavities cooled by liquid helium, the linac propels the ions to 90% of the speed of light.
 * **The Accumulator Ring**: Before entering the ring, the fast-moving ions pass through a micro-thin carbon or diamond foil. This strips away the electrons, transforming the ions into pure protons. The protons loop thousands of times around the ring to bundle into a tightly packed, highly concentrated bunch.
@@ -78,3 +79,56 @@ When scientists use neutrons as a probe, "neutron scattering" is the blanket ter
 3. Small-Angle Neutron Scattering (SANS)What it measures: The shape and size of large molecular structures (1 to 100 nanometers).How it works: Neutrons scatter at very low angles as they pass through a sample. This is the go-to technique for biophysicists studying complex proteins, polymers, or viruses.
 4. Neutron ReflectometryWhat it measures: The thickness, roughness, and composition of ultra-thin chemical layers.How it works: A highly focused neutron beam glances off a flat surface (like a mirror). Measuring the reflection reveals the microscopic details of thin films, like the surfaces of computer chips or cell membranes.
 5. Neutron Imaging (Radiography)What it measures: The internal visual layout of a solid object.How it works: This is essentially a "neutron X-ray." Instead of looking at scattered waves, a detector takes a shadow picture of the neutrons passing straight through an object, showing liquid flowing inside metal parts
+
+**How neutron scattering works?**
+
+Neutrons interact via the short-range strong nuclear force. 
+
+* The cross section varies randomly from isotope to isotope. For example, ordinary hydrogen ($^1\text{H}$ has a very large scattering cross section, while deuterium $^2\text{H}$ has a much smaller. 
+
+* The interaction depends heavily on whether the spin of the incoming neutron is aligned parallel or antiparallel to the spin of the target nucleus. 
+
+* At very low energies (thermal and cold neutrons), the scattering cross section typically depends on the neutron wavelength or obeys a $\frac{1}{v}(1/v)$. 
+
+* As the kinetic energy increases, the neutron can hit discrete resonance energies that match the energy levels of the compound nucleus, causing the cross section to suddenly spike by orders of magnitude. 
+
+* Neutrons possess an intrinsic magnetic moment. If the sample contains atoms with unpaired electrons (like transition metals or rare earth elements), the neutron's magnetic dipole interacts with the magnetic field of those electrons. This creates an additional magnetic scattering cross section that depends on the direction and magnitude of the local magnetic fields within the material. 
+
+* The differential cross section $\frac{d\sigma }{d\Omega }$ dictates how likely a neutron is to scatter into a specific angle. Nuclear scattering is typically isotropic (equal in all directions) because nuclei are tiny compared to the neutron's wavelength. Magnetic scattering, however, drops off significantly at higher angles due to the larger size of the electron cloud. Because the atomic nucleus (femtometer scale) is roughly 100,000 times smaller than the neutron's wavelength (angstrom scale), the nucleus acts as a point-like scatterer.
+
+**Elastic vs Inelastic scattering**
+
+In elastic scattering, neutrons bounce off the sample without changing their kinetic energy $\Delta E = 0$. This technique is used exclusively to determine the static arrangement of atoms or magnetic moments. In inelastic scattering, neutrons exchange energy and momentum with the sample $\Delta E \neq 0$. This allows scientists to observe the internal motions, vibrations, and excitations of atoms and molecules.
+
+**Neutron familiarity**
+
+* It consists of one up $(u)$ quark and two down $(d)$ quarks $(udd)$.
+* It is a fermion with intrinsic spin $s = \frac{1}{2}$, meaning it obeys Fermi-Dirac statistics and the Pauli Exclusion Principle.
+* It's rest mass = $m_n \approx 939.57 \text{ MeV/c}^2$
+* The proton and neutron are treated as two states of the same particle (the nucleon) split by an abstract space called isospin. The neutron is assigned the $I_z = -\frac{1}{2}$ state.
+* Even though the neutron has a net electric charge of zero, it possesses a non-zero magnetic dipole moment, $\mu _{n}\approx -1.913\mu _{N}$. Where, $\mu_N = \frac{e\hbar}{2m_p} = 5*10^{-27}$ $T/J$ is nuclear magneton. The negative sign indicates that its magnetic moment is oriented opposite to its intrinsic spin. In undergraduate quantum mechanics, this is a crucial proof that the neutron is not an elementary particle. It implies the existence of internal, moving localized charged distributions. 
+* Thermal neutrons have energy 25 $meV$. At this energy the de Broglie wavelength ~ 1.8 $A^0$. Because this wavelength matches the interatomic spacing of solids, thermal neutrons undergo Bragg diffraction, allowing physicists to map crystal lattices just like X-rays.
+
+**Neutron decay**
+
+* While a neutron bound inside a stable nucleus can last indefinitely, a free neutron is unstable. It decays via the weak interaction through \(\beta ^{-}\) decay. 
+* Decay Equation: $n\rightarrow p+e^{-}+{\nu }_{e}$
+
+* The Mechanism: At the sub-nucleonic level, one of the down quarks emits a virtual $`W^{-}`$ boson and transforms into an up quark $`d \rightarrow u + W^-`$. The $W^{-}$ boson immediately decays into an electron and an electron antineutrino.
+* Lifetime: A free neutron has a mean lifetime ~ 15 minutes.
+
+**ISospin**
+
+Isospin is a powerful quantum number in particle and nuclear physics that allows physicists to treat protons and neutrons as two variations of the same fundamental particle—the nucleon. It is primarily important because the strong nuclear force is "charge independent," meaning it acts the same between two protons, two neutrons, or a proton and a neutron
+
+**Bragg Diffraction**
+
+When a coherent wave hits a crystal, it does not just reflect off the top surface. Because atoms are tiny and spaced apart, the wave penetrates the material and scatters off multiple parallel planes of atoms simultaneously. The wave reflecting off the second plane travels slightly further than the wave reflecting off the first plane.  If this extra travel distance equals an integer number of full wavelengths, the shifting waves line up perfectly (in-phase). They constructively interfere to create a bright, measurable signal known as a Bragg peak. If the extra distance is not an integer multiple of the wavelength, the waves get out of phase and cancel each other out entirely.
+
+$\mathbf{n\lambda =2d}\sin \mathbf{\theta }$
+
+The detector sits on a motorized arm that swings in an arc around the sample. The angle between the direct incident beam and the detector is exactly \(2\theta\).
+
+* Why X-rays and neutron behave differently under Bragg diffraction?
+
+X-rays scatter off electron clouds. Heavy elements with many electrons (like Lead or Gold) scatter X-rays intensely, while light elements (like Hydrogen) are virtually invisible. Neutrons scatter off the atomic nuclei via the strong force. Their scattering power depends on the isotope, meaning you can easily pinpoint light hydrogen atoms right next to heavy metal atoms in a crystal lattice.
