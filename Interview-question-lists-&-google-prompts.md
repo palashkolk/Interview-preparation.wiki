@@ -1,3 +1,31 @@
+1. What is spallation neutron source?
+1. How spallation process works?
+1. What are the different uses of SNS?
+1. What are the advantages of SNS over other methods?
+1. What are the advanced technologies that has been used in generation of SNS?
+1. What is the advantage of using neutron as probe compared to X-rays or lasers?
+1. What is neutron scattering? 
+1. On what factors neutron scattering depends on?
+1. Elastic scattering vs inelastic scattering of neutrons - difference in utility? 
+1. What is neutron's composition?
+1. What is neutron's spin, isospin and magnetic moment?
+1. Why isospin is important?
+1. How free neutron decays? What is free neutron's lifetime?
+1. What is nuclear magneton?
+1. What is Bragg diffraction?
+1. Why Neutrons and X-rays Act Differently in Bragg Diffraction
+
+
+
+
+
+
+
+
+
+
+
+
 * What are the different laboratories under US department of energy
 * What are the key operations of each centres?
 * Is it running any user facility?
