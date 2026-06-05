@@ -6,6 +6,8 @@
 1. What is the advantage of using neutron as probe compared to X-rays or lasers?
 1. What is neutron scattering? 
 1. On what factors neutron scattering depends on?
+1. What are the characteristic of neutrons generated in the SNS process?
+1. How are the neutrons cooled?
 1. Elastic scattering vs inelastic scattering of neutrons - difference in utility? 
 1. What is neutron's composition?
 1. What is neutron's spin, isospin and magnetic moment?
@@ -14,6 +16,7 @@
 1. What is nuclear magneton?
 1. What is Bragg diffraction?
 1. Why Neutrons and X-rays Act Differently in Bragg Diffraction
+1. How 
 
 
 
