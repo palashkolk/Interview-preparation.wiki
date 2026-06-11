@@ -149,3 +149,7 @@ A tandem accelerator is a highly specialized electrostatic particle accelerator 
     * High Beam Quality: It produces a stable, continuous direct current (DC) beam of particles with very precise energies. 
 
     * Versatility: It can accelerate a wide variety of elements and molecules, making it ideal for both light and heavy ions
+
+* Ion source uses RF: An external RF oscillator coil wraps around a gas-filled bottle to generate rapidly alternating electromagnetic fields. This high-frequency RF energy forces free electrons to shake violently, smashing them into neutral gas atoms to create a dense plasma. A high DC voltage then pulls positive ions out of this plasma, forming a focused beam. Because tandem accelerators require negative ions, this positive beam is immediately shot through an alkali metal vapor canal. The ions capture electrons from the vapor, transforming them into the negative ions necessary for the main electrostatic acceleration.
+
+* Use of SF6: High Dielectric Strength: SF₆ can withstand nearly three times more voltage than dry air at the same pressure before breaking down and sparking. The entire tandem accelerator pressure vessel is filled with high-pressure SF₆ gas to insulate the central terminal, which often sits at millions of volts.
