@@ -17,6 +17,7 @@
 1. What is Bragg diffraction?
 1. Why Neutrons and X-rays Act Differently in Bragg Diffraction
 1. What is a tandem accelerator? Why the name is tandem?
+1. Why gold foil is used in radiobiology beamline?
 
 
 
