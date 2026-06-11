@@ -132,3 +132,20 @@ The detector sits on a motorized arm that swings in an arc around the sample. Th
 * Why X-rays and neutron behave differently under Bragg diffraction?
 
 X-rays scatter off electron clouds. Heavy elements with many electrons (like Lead or Gold) scatter X-rays intensely, while light elements (like Hydrogen) are virtually invisible. Neutrons scatter off the atomic nuclei via the strong force. Their scattering power depends on the isotope, meaning you can easily pinpoint light hydrogen atoms right next to heavy metal atoms in a crystal lattice.
+
+**Tandem accelerators**
+
+A tandem accelerator is a highly specialized electrostatic particle accelerator that accelerates ions in two stages using a single high-voltage terminal. By injecting negatively charged ions and stripping their electrons halfway through, it effectively doubles the final energy of the particles without needing excessive electrical power. The name "tandem" comes from the literal definition of the word—a pair of horses harnessed one behind the other. The accelerator uses its high voltage terminal twice in a sequential, two-stage process. Tandem refers to a group of two or more things—people, animals, or objects—arranged one behind another, or working together in conjunction to achieve a common goal.
+
+* First Acceleration: Negatively charged ions are generated at ground potential and accelerated toward a highly positively charged terminal in the center of the machine.
+
+* The Stripper: As the ions reach the center terminal, they pass through a "stripper" (a very thin carbon foil or a gas canal). This violently rips away some of their electrons, converting the negative ions into positively charged ions.
+
+* Second Acceleration: Because like charges repel, the now-positive ions are forcefully pushed away from the positive center terminal, sending them accelerating back toward ground potential and effectively doubling their energy.
+
+* Why is it used?
+    * Easier Maintenance: Because the ion source (where particles are initially created and injected) remains at ground potential, it is highly accessible for samples to be changed or repaired without shutting down the whole high-voltage system.
+
+    * High Beam Quality: It produces a stable, continuous direct current (DC) beam of particles with very precise energies. 
+
+    * Versatility: It can accelerate a wide variety of elements and molecules, making it ideal for both light and heavy ions
