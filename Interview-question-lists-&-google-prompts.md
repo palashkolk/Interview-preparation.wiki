@@ -18,6 +18,8 @@
 1. Why Neutrons and X-rays Act Differently in Bragg Diffraction
 1. What is a tandem accelerator? Why the name is tandem?
 1. Why gold foil is used in radiobiology beamline?
+1. What is Bragg curve? Why is it important?
+1. Why Bragg peak occurs? Dependency of energy deposition with velocity?
 
 
 
