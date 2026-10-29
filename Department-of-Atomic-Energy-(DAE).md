@@ -7,6 +7,7 @@ Here's a breakdown of DAE's main components:
    1. Variable Energy Cyclotron Centre (VECC), Kolkata.
    1. Atomic Minerals Directorate for Exploration and Research (AMD), Hyderabad.
    1. Global Centre for Nuclear Energy Partnership (GCNEP), Bahadurgarh. 
+   1. VIZAG
 2. Industries & Mineral Sector
    1. Nuclear Fuel Complex (NFC), Hyderabad.
    1. Heavy Water Board (HWB), Mumbai.
