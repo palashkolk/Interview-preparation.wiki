@@ -11,6 +11,7 @@ Here's a breakdown of DAE's main components:
 2. Industries & Mineral Sector
    1. Nuclear Fuel Complex (NFC), Hyderabad.
    1. Heavy Water Board (HWB), Mumbai.
-   1. Board of Radiation and Isotope Technology (BRIT), Mumbai. 
+   1. Board of Radiation and Isotope Technology (BRIT), Mumbai.
+   1. NPCIL
 3. PSU
 4. DAE Aided institutes
